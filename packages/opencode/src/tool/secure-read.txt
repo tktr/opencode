@@ -1,0 +1,1 @@
+Reads a file from the filesystem in a secure manner.

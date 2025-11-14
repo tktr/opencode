@@ -4,6 +4,7 @@ import { GlobTool } from "./glob"
 import { GrepTool } from "./grep"
 import { ListTool } from "./ls"
 import { ReadTool } from "./read"
+import { SecureReadTool } from "./secure-read"
 import { TaskTool } from "./task"
 import { TodoWriteTool, TodoReadTool } from "./todo"
 import { WebFetchTool } from "./webfetch"
@@ -90,6 +91,7 @@ export namespace ToolRegistry {
       GrepTool,
       ListTool,
       ReadTool,
+      SecureReadTool,
       WriteTool,
       TodoWriteTool,
       TodoReadTool,
